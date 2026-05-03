@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "959436539444",
+    "project_id": "gktaskmanager",
+    "storage_bucket": "gktaskmanager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959436539444:android:7f0b9eb26d0ca970b92c61",
+        "android_client_info": {
+          "package_name": "com.ngoquanghieu.gk_taskmanager"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "959436539444-kqck5ub70hk7eq3319a24okn0mhp94n8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ngoquanghieu.gk_taskmanager",
+            "certificate_hash": "a100469c85b27fd0e8b29177b6f02d72595b6d41"
+          }
+        },
+        {
+          "client_id": "959436539444-437r0ojecmmrrspovrkb9vvgvspgu6tg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsRe6kidUOIZ75k5i6iQihDSG-4U0cZic"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "959436539444-437r0ojecmmrrspovrkb9vvgvspgu6tg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "959436539444-l0k77eej9a19s9vo43f9pgg34ta46ae5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ngoquanghieu.gkTaskmanager"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
